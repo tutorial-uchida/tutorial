@@ -1,0 +1,43 @@
+html {
+  background: #222;
+}
+
+.ring {
+  width: 40px;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid white;
+  outline: 2px solid white;
+  box-sizing: border-box;
+}
+
+.jaggle {
+  position: relative;
+  margin: 48px;
+}
+.eight-ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.eight-ring.right {
+  transform: rotate(90deg);
+}
+
+.rotate-container {
+  animation: 2s isolate linear infinite;
+}
+.rev {
+  animation-direction: reverse;
+}
+
+@keyframes isolate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}s
